@@ -1,0 +1,13 @@
+BUSINESS INSIGHTS
+
+1. Total Sales exceeded $10 million.
+
+2. November recorded the highest monthly sales.
+
+3. Classic Cars generated the highest revenue among all product lines.
+
+4. The top 10 customers contributed a significant share of total sales.
+
+5. Large deal sizes generated higher revenue than medium and small deals.
+
+6. Sales were distributed across multiple countries, with a few countries contributing the majority of revenue. 
